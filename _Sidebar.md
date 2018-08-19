@@ -8,23 +8,24 @@
 
 
 ## 开发脚手架
-* [内置bingo命令]()
-* [自定义bingo命令]()
+* [bingo run系列]
+* [内置sword命令]()
+* [自定义sword命令]()
 
 ## 路由
-* [路由注册](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [路由组](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [中间件](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
+* [路由注册]()
+* [路由组]()
+* [中间件]()
 
 ## 数据库操作
-* [数据库操作](https://github.com/onevcat/Kingfisher/wiki/FAQ)
-* [数据表操作](http://stackoverflow.com/search?q=kingfisher)
-* [表内数据操作](https://github.com/onevcat/Kingfisher/issues/new)
+* [数据库操作]()
+* [数据表操作]()
+* [表内数据操作]()
 
 ## 会话管理
-* [session](https://github.com/onevcat/Kingfisher/wiki/FAQ)
-* [cookie](http://stackoverflow.com/search?q=kingfisher)
-* [使用token](http://stackoverflow.com/search?q=kingfisher)
+* [session]()
+* [cookie]()
+* [使用token]()
 
 ## 更新日志
 * [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
