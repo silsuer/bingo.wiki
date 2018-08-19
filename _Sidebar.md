@@ -1,6 +1,6 @@
 ## 开始
 * [简介](https://github.com/silsuer/bingo/wiki)
-* [安装Bingo](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
+* [安装](https://github.com/silsuer/bingo/wiki/%E5%AE%89%E8%A3%85Bingo)
 * [开启服务](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 
 ## 配置文件操作
