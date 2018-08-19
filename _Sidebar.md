@@ -1,5 +1,5 @@
 ## 开始
-* [简介](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+* [简介](https://github.com/silsuer/bingo/wiki)
 * [安装Bingo](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
 * [开启服务](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 
