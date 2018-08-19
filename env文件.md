@@ -48,3 +48,11 @@ KVSTORAGE_BUCKET : bingo
 ```
 
 我们可以根据需要去变更里面的配置项，但是请注意，不要滥用env文件，与项目环境无关的配置请写在 `config/` 目录下的其他配置文件中，遵守项目规范.
+
+## 读取: Get()方法
+使用`bingo.Env.Get("CONFIG_ROOT")`即可获取到`env.yaml`中的`CONFIG_ROOT`配置项的值
+
+## 设置: Set() 方法
+使用 `bingo.Env.Set("key","value")` 设置`env`变量
+
+> 注意：只是在内存中添加或者修改了全局 `Env` 变量，并不会影响 `env.yaml`中的配置，当重启服务后该改动会失效.
