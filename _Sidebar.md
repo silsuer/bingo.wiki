@@ -3,7 +3,7 @@
 * [安装](https://github.com/silsuer/bingo/wiki/%E5%AE%89%E8%A3%85Bingo)
 
 ## 配置文件操作
-* [env文件操作]()
+* [env文件操作](https://github.com/silsuer/bingo/wiki/env%E6%96%87%E4%BB%B6)
 * [配置读取与写入]()
 
 
