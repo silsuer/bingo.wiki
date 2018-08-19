@@ -4,7 +4,7 @@
 
 ## 配置文件操作
 * [env文件操作](https://github.com/silsuer/bingo/wiki/env%E6%96%87%E4%BB%B6)
-* [配置读取与写入]()
+* [配置读取与写入](https://github.com/silsuer/bingo/wiki/%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6)
 
 
 ## 开发脚手架
