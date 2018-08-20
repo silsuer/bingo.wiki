@@ -14,8 +14,9 @@
 
 ## 路由
 * [路由注册](https://github.com/silsuer/bingo/wiki/%E8%B7%AF%E7%94%B1%E6%B3%A8%E5%86%8C)
+* [中间件](https://github.com/silsuer/bingo/wiki/%E4%B8%AD%E9%97%B4%E4%BB%B6)
 * [路由组]()
-* [中间件]()
+
 
 ## 数据库操作
 * [数据库操作]()
