@@ -20,8 +20,7 @@
 
 ## 数据库操作
 * [数据库操作]()
-* [数据表操作]()
-* [表内数据操作]()
+* [数据表操作](https://github.com/silsuer/bingo/wiki/%E6%95%B0%E6%8D%AE%E8%A1%A8%E6%93%8D%E4%BD%9C)
 
 ## 会话管理
 * [session]()
