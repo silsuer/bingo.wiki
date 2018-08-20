@@ -9,7 +9,7 @@
 
 ## 开发脚手架
 * [bingo run系列](https://github.com/silsuer/bingo/wiki/bingo-run-%E7%B3%BB%E5%88%97)
-* [内置sword命令]()
+* [内置sword命令](https://github.com/silsuer/bingo/wiki/%E5%86%85%E7%BD%AEsword%E5%91%BD%E4%BB%A4)
 * [自定义sword命令]()
 
 ## 路由
