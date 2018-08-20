@@ -28,4 +28,4 @@
 * [使用token]()
 
 ## 更新日志
-* [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+* [Change Log](https://github.com/silsuer/bingo/wiki/Change-Log)
