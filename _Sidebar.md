@@ -13,7 +13,7 @@
 * [自定义sword命令](https://github.com/silsuer/bingo/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89sword%E5%91%BD%E4%BB%A4)
 
 ## 路由
-* [路由注册]()
+* [路由注册](https://github.com/silsuer/bingo/wiki/%E8%B7%AF%E7%94%B1%E6%B3%A8%E5%86%8C)
 * [路由组]()
 * [中间件]()
 
